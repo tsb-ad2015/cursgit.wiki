@@ -1,1 +1,1 @@
-#Pàgina principal wiki
+# Pàgina principal wiki
