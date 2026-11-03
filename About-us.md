@@ -1,1 +1,1 @@
-#Informació sobre el project
+# Informació sobre el project
